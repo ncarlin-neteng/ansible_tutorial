@@ -51,4 +51,4 @@
       apt:
         name: mariadb-server
         state: latest
-      when: ansible_distribution == "RedHat" or ansible_distribution == "Rocky"
+      when: ansible_distribution == "Ubuntu"
