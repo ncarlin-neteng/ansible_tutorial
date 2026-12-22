@@ -36,3 +36,19 @@
           - php
         state: latest
       when: ansible_distribution == "RedHat" or ansible_distribution == "Rocky"
+
+- hosts: db_servers
+  become: true
+  tasks:
+
+    - name: install mariadb package (RHEL/Rocky)
+      dnf:
+        name: mariadb
+        state: latest
+      when: ansible_distribution == "RedHat" or ansible_distribution == "Rocky"
+
+    - name: install mariadb package (Ubuntu)
+      apt:
+        name: mariadb-server
+        state: latest
+      when: ansible_distribution == "RedHat" or ansible_distribution == "Rocky"
