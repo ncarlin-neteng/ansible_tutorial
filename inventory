@@ -7,3 +7,6 @@
 
 [file_servers]
 192.168.158.129
+
+[workstations]
+192.168.158.131
